@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; color: #1a2332; font-size: 11pt; line-height: 1.35; }
+  .page { width: 210mm; padding: 12mm 18mm; }
+  header { border-bottom: 3px solid #00b8d4; padding-bottom: 12px; margin-bottom: 14px; position: relative; padding-right: 105px; min-height: 96px; }
+  header img.photo { position: absolute; right: 0; top: 0; width: 92px; height: 92px; object-fit: cover; border-radius: 10px; border: 2px solid #00b8d4; }
+  header h1 { font-size: 24pt; letter-spacing: .5px; color: #0b1526; }
+  header h1 span { color: #00b8d4; }
+  header .tag { font-size: 12.5pt; color: #3d4a63; margin: 4px 0 8px; }
+  header .contact { font-size: 9.5pt; color: #5a6a86; }
+  header .contact a { color: #007a8f; text-decoration: none; }
+  h2 { font-size: 12pt; text-transform: uppercase; letter-spacing: 2px; color: #007a8f; margin: 12px 0 6px; border-bottom: 1px solid #d7e3ec; padding-bottom: 4px; }
+  .item { margin-bottom: 7px; }
+  .item .head { display: flex; justify-content: space-between; align-items: baseline; }
+  .item .head strong { font-size: 11.5pt; color: #0b1526; }
+  .item .head em { font-style: normal; font-size: 9.5pt; color: #5a6a86; }
+  .item .sub { font-size: 10.5pt; color: #007a8f; margin: 1px 0 3px; }
+  .item p, .item li { font-size: 10.5pt; color: #33415c; }
+  ul { margin: 2px 0 0 18px; }
+  li { margin-bottom: 2px; }
+  .skills { display: grid; grid-template-columns: 130px 1fr; row-gap: 4px; font-size: 10.5pt; }
+  .skills dt { font-weight: 700; color: #0b1526; }
+  .skills dd { color: #33415c; }
+  footer { margin-top: 8px; font-size: 8.5pt; color: #8a97ad; border-top: 1px solid #d7e3ec; padding-top: 8px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <img class="photo" src="assets/profile.jpg" alt="Ramesh Sujanthan" />
+    <h1>Ramesh <span>Sujanthan</span></h1>
+    <p class="tag">Aspiring Software Engineer — Java · Spring Boot · REST APIs · PostgreSQL · React · Building AI Agents with n8n</p>
+    <p class="contact">
+      sujanleo242@gmail.com &nbsp;|&nbsp;
+      <a href="https://www.linkedin.com/in/ramesh-sujanthan">linkedin.com/in/ramesh-sujanthan</a> &nbsp;|&nbsp;
+      <a href="https://github.com/sujanthan242">github.com/sujanthan242</a> &nbsp;|&nbsp; Sri Lanka
+    </p>
+  </header>
+
+  <h2>Education</h2>
+  <div class="item">
+    <div class="head"><strong>BICT (Hons) — Software</strong><em>2023 — 2027</em></div>
+    <p class="sub">South Eastern University of Sri Lanka, Faculty of Technology</p>
+    <p>Bachelor of Information and Communication Technology, 2023/2024 batch — currently Year 2, Semester 1.</p>
+  </div>
+  <div class="item">
+    <div class="head"><strong>Java + Spring Boot Specialization</strong><em>In progress</em></div>
+    <p class="sub">Udemy · Telusko</p>
+    <p>Core Java to Spring AI: Spring Framework, Spring Boot, REST, Spring Data JPA, Spring Security, JWT/OAuth2, Docker, microservices.</p>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <dl class="skills">
+    <dt>Languages</dt><dd>Java, JavaScript, HTML5, CSS3</dd>
+    <dt>Frontend</dt><dd>React, Tailwind CSS</dd>
+    <dt>Backend</dt><dd>Spring Boot, Spring Security, Hibernate / JPA, REST API design</dd>
+    <dt>Data &amp; Auth</dt><dd>PostgreSQL, JWT authentication</dd>
+    <dt>Tools</dt><dd>Docker, Maven, Git &amp; GitHub, CI/CD basics</dd>
+    <dt>AI / Agents</dt><dd>n8n workflow automation, AI agents (chat, document Q&amp;A), LLM APIs (Gemini), RAG-style retrieval</dd>
+    <dt>Exploring</dt><dd>Spring AI, microservices, system design</dd>
+  </dl>
+
+  <h2>Projects &amp; Building</h2>
+  <div class="item">
+    <div class="head"><strong>AI Agents with n8n</strong><em>Dec 2026</em></div>
+    <p>Built and demoed AI agents on n8n: a clinic WhatsApp-style support agent answering patient questions in Tanglish, and a document Q&amp;A agent that reads documents and answers questions from them.</p>
+  </div>
+  <div class="item">
+    <div class="head"><strong>Faculty AI App (Pilot)</strong><em>Spring Boot + React PWA</em></div>
+    <p>Pilot AI study assistant for faculty students: upload lecture notes/past papers, ask questions, get sourced answers with lecture/page references (RAG-style retrieval), with mother-language explanations.</p>
+  </div>
+  <div class="item">
+    <div class="head"><strong>Matroxx — Founder</strong><em>Service startup · Building</em></div>
+    <p>Founded Matroxx, a small software/AI services startup; building its website and AI-agent service offerings while studying.</p>
+  </div>
+    <p>A newsletter for Sri Lankan tech undergrads — hackathons, internships, free courses and scholarships with deadlines.</p>
+  </div>
+
+  <h2>Highlights</h2>
+  <ul>
+    <li>Grew a LinkedIn network of <strong>1,600+ engineers, students and recruiters</strong> — learning how the industry talks.</li>
+    <li>Learning in public: AI agents, open-source-style building and startup work while studying full-time.</li>
+    <li>Open to <strong>software engineering internships</strong> — ships, learns fast, builds with AI in the loop.</li>
+  </ul>
+
+  <footer>References available on request · Last updated December 2026</footer>
+</div>
+</body>
+</html>
