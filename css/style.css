@@ -328,3 +328,29 @@ footer { border-top: 1px solid rgba(0,229,255,.12); padding: 28px 0; background:
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ============ MOBILE FIX 2026-12-19 ============ */
+@media (max-width: 860px) {
+  #nav { padding: 14px 5%; }
+  .logo { font-size: 1.45rem; }
+  #home { min-height: auto; padding: 104px 0 56px; }
+  .hero-grid { gap: 28px; }
+  .halo { width: min(250px, 64vw); }
+  .hello { font-size: 1.35rem; }
+  .hero-text h1 { font-size: clamp(2rem, 9vw, 2.6rem); }
+  .im { font-size: 1.05rem; }
+  .hero-sub { font-size: .98rem; margin-bottom: 24px; }
+  .hero-cta { margin-bottom: 24px; gap: 12px; }
+  .scroll-hint { display: none; }
+  section { padding: 60px 0; }
+  .sec-title { margin-bottom: 36px; }
+  .about-photo { max-width: 280px; }
+  .footer-inner { gap: 16px; }
+  .c-row { padding: 16px 18px; }
+  .c-row em { word-break: break-word; }
+}
+@media (max-width: 620px) {
+  .hero-cta .btn { width: auto; flex: 1 1 140px; padding: 13px 18px; }
+  .tile-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .cta-banner { padding: 44px 22px; }
+}
