@@ -1,268 +1,198 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ramesh sujanthan — Aspiring Software Engineer</title>
-<meta name="description" content="Portfolio of Ramesh sujanthan, an aspiring software engineer building full-stack: React + Tailwind frontends, Java + Spring Boot backends, PostgreSQL — and AI in the loop. BICT (Hons) @ South Eastern University of Sri Lanka." />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Ramesh sujanthan — Aspiring Software Engineer" />
-<meta property="og:description" content="Full-stack: React + Tailwind frontends, Java + Spring Boot backends. Building with AI in the loop." />
-<meta property="og:image" content="https://sujanthan242.github.io/MyPortfolioWebsite/assets/og-image.png?v=20261221f" />
-  <meta name="twitter:card" content="summary_large_image" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="css/style.css?v=20261221g" />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Ramesh sujanthan","jobTitle":"Aspiring Software Engineer",
-"description":"BICT (Hons) undergraduate at the South Eastern University of Sri Lanka. Full-stack: HTML, CSS, JavaScript, React, Tailwind, Java, Spring Boot, REST APIs, PostgreSQL. Exploring Spring AI & RAG.",
-"sameAs":["https://www.linkedin.com/in/ramesh-sujanthan"],
-"knowsAbout":["Java","Spring Boot","React","Tailwind CSS","JavaScript","REST APIs","PostgreSQL","Docker","Spring AI","RAG"]}
-</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramesh Sujanthan — Aspiring Software Engineer</title>
+<meta name="description" content="Ramesh Sujanthan — backend-first software engineer building with Java, Spring Boot, React and AI agents. BICT Software undergraduate at SEUSL, founder of Matroxx.">
+<meta property="og:title" content="Ramesh Sujanthan — Aspiring Software Engineer">
+<meta property="og:description" content="Java • Spring Boot • REST APIs • PostgreSQL • React • AI Agents">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sujanthan242.github.io/MyPortfolioWebsite/assets/og-image.png?v=20261221f">
+<style>
+:root{--bg:#07060a;--panel:rgba(255,255,255,.045);--line:rgba(255,196,86,.22);--gold:#ffc456;--red:#ff3b30;--cyan:#7ee7ff;--text:#f5f1e8;--muted:#b9b2a4}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;line-height:1.65}
+body::before{content:"";position:fixed;inset:0;background:
+ radial-gradient(700px 420px at 85% -5%,rgba(255,59,48,.20),transparent 60%),
+ radial-gradient(800px 500px at -10% 30%,rgba(255,196,86,.12),transparent 60%),
+ radial-gradient(600px 400px at 50% 110%,rgba(126,231,255,.08),transparent 60%),
+ linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+ background-size:auto,auto,auto,44px 44px,44px 44px;pointer-events:none;z-index:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(7,6,10,.72);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:.14em}.logo b{color:var(--gold)}
+nav .links{display:flex;gap:26px}nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--gold)}
+@media(max-width:760px){nav .links{display:none}}
+section{padding:84px 0}
+.kicker{color:var(--gold);letter-spacing:.32em;font-size:.72rem;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.04;margin:14px 0}
+h1 .grad{background:linear-gradient(92deg,var(--gold),var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:10px 0 14px}
+.lead{color:var(--muted);max-width:640px;font-size:1.06rem}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:64px}
+@media(max-width:900px){.hero{grid-template-columns:1fr;text-align:center}.lead{margin:0 auto}}
+.typed{color:var(--cyan);font-weight:600;min-height:1.6em}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+@media(max-width:900px){.btns{justify-content:center}}
+.btn{padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.95rem;transition:.25s}
+.btn-fill{background:linear-gradient(92deg,var(--red),#ff7a18);color:#fff;box-shadow:0 8px 30px rgba(255,59,48,.35)}
+.btn-fill:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(255,59,48,.5)}
+.btn-ghost{border:1px solid var(--line);color:var(--text);background:var(--panel)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.reactor{position:relative;width:min(360px,80vw);aspect-ratio:1;margin:0 auto}
+.ring{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(255,196,86,.5);animation:spin 26s linear infinite}
+.ring.r2{inset:9%;border:1px solid rgba(126,231,255,.35);border-top-color:var(--cyan);animation:spinr 14s linear infinite}
+.ring.r3{inset:18%;border:2px dotted rgba(255,59,48,.55);animation:spin 20s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes spinr{to{transform:rotate(-360deg)}}
+.core{position:absolute;inset:24%;border-radius:50%;overflow:hidden;border:3px solid var(--gold);box-shadow:0 0 44px rgba(255,196,86,.55),0 0 110px rgba(255,59,48,.35),inset 0 0 30px rgba(0,0,0,.4)}
+.core img{width:100%;height:100%;object-fit:cover}
+.core::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 88%,rgba(126,231,255,.35),transparent 55%)}
+.status{margin-top:22px;text-align:center;color:var(--muted);font-size:.86rem;letter-spacing:.18em;text-transform:uppercase}
+.status i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#37e08b;box-shadow:0 0 12px #37e08b;margin-right:8px;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:36px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;transition:.3s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--red),var(--gold),transparent)}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,196,86,.55);box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.card h3{margin-bottom:8px;font-size:1.15rem}.card p{color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;margin-top:14px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;color:var(--gold);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+.card a{color:var(--cyan);text-decoration:none;font-weight:600}
+.timeline{margin-top:40px;position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:10px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--red),var(--gold),var(--cyan));opacity:.7}
+.t-item{position:relative;padding:0 0 34px}
+.t-item::before{content:"";position:absolute;left:-31px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--gold);box-shadow:0 0 16px rgba(255,196,86,.8)}
+.t-date{color:var(--gold);font-weight:800;letter-spacing:.14em;font-size:.82rem}
+.t-item h3{margin:4px 0}.t-item p{color:var(--muted);max-width:720px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.skills span{padding:9px 18px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:.9rem;transition:.25s}
+.skills span:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.contact{text-align:center}
+.contact .btns{justify-content:center}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);text-align:center;font-size:.9rem;position:relative;z-index:1}
+.reveal{opacity:0;transform:translateY(26px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ULTRA FUTURISTIC */
+#boot{position:fixed;inset:0;background:#050408;z-index:200;display:flex;flex-direction:column;gap:18px;align-items:center;justify-content:center;transition:opacity .7s,visibility .7s}
+#boot.done{opacity:0;visibility:hidden}
+#boot .core2{width:92px;height:92px;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 44px rgba(255,196,86,.8),inset 0 0 30px rgba(126,231,255,.7);animation:pulse 1.1s infinite}
+#boot p{letter-spacing:.34em;font-size:.72rem;color:var(--gold);text-transform:uppercase}
+.card{border-radius:6px 26px 6px 26px;background:linear-gradient(155deg,rgba(255,196,86,.10),rgba(10,8,18,.94) 45%,rgba(255,59,48,.07))}
+.card:hover{transform:translateY(-10px) rotateX(3deg) rotateY(-3deg) scale(1.015)}
+.grid{perspective:1200px}
+.t-date{display:inline-block;padding:4px 14px;border:1px solid rgba(255,196,86,.5);border-radius:999px;color:var(--gold);background:rgba(255,196,86,.08)}
+h2{background:linear-gradient(92deg,#fff,var(--gold) 58%,var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+section{position:relative}
+</style>
 </head>
-<body>
+<body><div id="boot"><div class="core2"></div><p>Initializing Sujay.Dev</p></div>
+<nav><div class="wrap">
+<div class="logo">SUJAY<b>.</b>DEV</div>
+<div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#education">Education</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</div></nav>
 
-<!-- ================= NAV ================= -->
-<nav id="nav">
-  <a href="#home" class="logo"><span>S</span>ujanthan</a>
-  <div class="nav-links">
-    <a href="#home" class="active">Home</a>
-    <a href="#about">About</a>
-    <a href="#work">Work</a>
-    
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </div>
-  <button id="menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
-</nav>
-<div id="mobile-menu">
-  <a href="#home">Home</a><a href="#about">About</a><a href="#work">Work</a>
-  <a href="#skills">Skills</a><a href="#contact">Contact</a>
+<header class="wrap hero">
+<div>
+<div class="kicker">System Online · Bogawanthalawa, Sri Lanka</div>
+<h1>Ramesh<br><span class="grad">Sujanthan</span></h1>
+<p class="typed" id="typed"></p>
+<p class="lead">Backend-first software engineer in the making — Java and Spring Boot at the core, React on the front, AI agents on top. BICT Software undergraduate at South Eastern University of Sri Lanka, founder of Matroxx.</p>
+<div class="btns">
+<a class="btn btn-fill" href="#work">Explore my work</a>
+<a class="btn btn-ghost" href="https://sujanthan242.github.io/MyPortfolioWebsite/assets/Ramesh-Sujanthan-CV.pdf" download>Download CV</a>
+<a class="btn btn-ghost" href="https://wa.me/94742266595" target="_blank" rel="noopener">WhatsApp</a>
 </div>
-
-<!-- ================= 1. HERO ================= -->
-<header id="home">
-  <div class="container hero-grid">
-    <div class="hero-text">
-      <p class="hello reveal">Hello,</p>
-      <h1 class="reveal">Hi! I'm <span class="cyan">Ramesh sujanthan</span></h1>
-      <p class="im reveal">And I'm <span class="typed-wrap"><span id="typed"></span><span class="caret"></span></span></p>
-      <p class="hero-sub reveal">BICT (Hons) undergraduate crafting full-stack experiences — responsive frontends with React &amp; Tailwind, solid backends with Java &amp; Spring Boot, and AI in the loop.</p>
-      <div class="hero-cta reveal">
-        <a href="assets/Ramesh-Sujanthan-CV.pdf" class="btn btn-fill" download>Download CV</a>
-        <a href="#contact" class="btn btn-line">Hire Me</a>
-      </div>
-      <div class="socials reveal">
-        <a href="https://github.com/sujanthan242" target="_blank" rel="noopener" aria-label="GitHub" class="soc"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.15c0 .3.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
-        <a href="https://www.linkedin.com/in/ramesh-sujanthan" target="_blank" rel="noopener" aria-label="LinkedIn" class="soc"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
-        <a href="https://wa.me/94742266595" target="_blank" rel="noopener" aria-label="WhatsApp" class="soc"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
-        <a href="mailto:sujanleo242@gmail.com" aria-label="Email" class="soc"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
-      </div>
-    </div>
-    <div class="hero-photo reveal">
-      <div class="halo"><img src="assets/profile.jpg" alt="Ramesh sujanthan" /></div>
-    </div>
-  </div>
-  <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+</div>
+<div>
+<div class="reactor"><div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
+<div class="core"><img src="assets/profile.jpg" alt="Ramesh Sujanthan"></div></div>
+<div class="status"><i></i>Open to internships</div>
+</div>
 </header>
 
-<!-- ================= 2. ABOUT ================= -->
-<section id="about">
-  <div class="container">
-    <p class="eyebrow reveal">Let me introduce myself</p>
-    <h2 class="sec-title reveal">About <span class="cyan">Me</span></h2>
-    <div class="about-grid">
-      <div class="about-photo reveal"><img src="assets/profile.jpg" alt="Ramesh sujanthan" /></div>
-      <div class="about-text reveal">
-        <p>I'm a Software Development undergraduate at the <strong>South Eastern University of Sri Lanka</strong> (BICT, 2023/2024 batch), going deep on backend engineering with Java and the Spring ecosystem — designing REST APIs, modelling data in PostgreSQL, securing services with Spring Security and JWT, shipping in Docker containers.</p>
-        <p>On the frontend I build responsive interfaces with HTML, CSS, JavaScript, React and Tailwind — and I build with <strong>AI in the loop</strong>: exploring Spring AI &amp; RAG while AI tools sharpen how I code, debug and learn.</p>
-        <p>I build in public: AI agents with n8n, a Faculty AI app for my university, and Matroxx — the service startup I founded — with a growing network of 1,600+ engineers, students and recruiters.</p>
-        <a href="assets/Ramesh-Sujanthan-CV.pdf" class="btn btn-fill" download>Download CV</a>
-      </div>
-    </div>
-  </div>
+<section id="about" class="wrap reveal">
+<div class="kicker">About</div><h2>Built like a system.<br>Powered like a reactor.</h2>
+<p class="lead">I'm a Software Development undergraduate at the <strong>South Eastern University of Sri Lanka</strong> (BICT, 2023/2024 batch), going deep on backend engineering with Java and the Spring ecosystem — designing REST APIs, modelling data in PostgreSQL, securing services with Spring Security and JWT, shipping in Docker containers. I build with AI in the loop, explore Spring AI and RAG, and founded <strong>Matroxx</strong>, a service startup building websites, AI agents and automation for businesses. Available for remote/night internships alongside my studies.</p>
 </section>
 
-<!-- ================= 3. LATEST WORK ================= -->
-<section id="work">
-  <div class="container">
-    <p class="eyebrow reveal">What I will do for you</p>
-    <h2 class="sec-title reveal">Latest <span class="cyan">Work</span></h2>
-    <div class="filter-pills reveal">
-      <button class="fpill active" data-filter="all">All</button>
-      <button class="fpill" data-filter="building">Building</button>
-      <button class="fpill" data-filter="learning">Learning</button>
-    </div>
-    <div class="work-grid">
-      <article class="work-card reveal" data-cat="building">
-        <div class="work-top"><span class="work-emoji">🤖</span><span class="pill">Building</span></div>
-        <h3>AI Agents with n8n</h3>
-        <p>Working AI agents for real businesses — a clinic WhatsApp support agent and a document Q&amp;A agent that answers from uploaded files.</p>
-        <div class="tags"><span>n8n</span><span>AI Agents</span><span>Automation</span></div>
-      </article>
-      <article class="work-card reveal" data-cat="learning">
-        <div class="work-top"><span class="work-emoji">🎓</span><span class="pill">Pilot built</span></div>
-        <h3>Faculty AI</h3>
-        <p>An AI study app for my faculty — students upload lecture notes and past papers and get lecturer-style answers with sources. Spring Boot + React PWA.</p>
-        <div class="tags"><span>Spring Boot</span><span>React</span><span>RAG</span></div>
-      </article>
-      <article class="work-card reveal" data-cat="building">
-        <div class="work-top"><span class="work-emoji">🚀</span><span class="pill">Founder</span></div>
-        <h3>Matroxx</h3>
-        <p>The service startup I founded — building websites, AI agents and automation for businesses, with a small agent team and human sign-off at every release.</p>
-        <div class="tags"><span>Founder</span><span>Web</span><span>AI</span></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- JOURNEY SECTION ON HOLD (restore when Sujay gives timeline milestones)
-<!-- JOURNEY SECTION ON HOLD: see hold-journey.html (restore when Sujay gives timeline milestones) -->
-<!-- ================= 5. EDUCATION ================= -->
-<section id="education">
-  <div class="container">
-    <p class="eyebrow reveal">Where I learn</p>
-    <h2 class="sec-title reveal">Edu<span class="cyan">cation</span></h2>
-    <div class="edu-list">
-      <div class="edu-card reveal">
-        <span class="t-date">2020</span>
-        <h3>G.C.E. Ordinary Level</h3>
-        <p class="cyan">Tientsin Tamil Maha Vidyalaya, Bogawanthalawa</p>
-        <p>Results: 6A, 2B, 1C — Mathematics A, Science B.</p>
-      </div>
-      <div class="edu-card reveal">
-        <span class="t-date">2020 ⟶ 2023</span>
-        <h3>G.C.E. Advanced Level</h3>
-        <p class="cyan">Norwood Tamil Maha Vidyalayam</p>
-        <p>Engineering Technology stream — results: 2B, 1C.</p>
-      </div>
-      <div class="edu-card reveal">
-        <span class="t-date">2024 ⟶ 2025</span>
-        <h3>English Diploma</h3>
-        <p class="cyan">Tea Leaf Trust, Bogawanthalawa</p>
-        <p>One-year English diploma.</p>
-      </div>
-      <div class="edu-card reveal">
-        <span class="t-date">2025</span>
-        <h3>Full-Stack Development</h3>
-        <p class="cyan">Udemy</p>
-        <p>Full-stack development course completed on Udemy.</p>
-      </div>
-      <div class="edu-card reveal">
-        <span class="t-date">2025 ⟶ 2029</span>
-        <h3>BICT (Hons) — Software</h3>
-        <p class="cyan">South Eastern University of Sri Lanka</p>
-        <p>Bachelor of Information and Communication Technology, Faculty of Technology. 2023/2024 batch, currently studying.</p>
-      </div>
-      <div class="edu-card reveal">
-        <span class="t-date">In progress</span>
-        <h3>Java + Spring Boot Specialization</h3>
-        <p class="cyan">Udemy · Telusko</p>
-        <p>Core Java to Spring AI: Spring Framework, REST, Data JPA, Security, JWT, Docker, microservices — with hands-on projects.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= 6. WHAT I DO ================= -->
-<section id="services">
-  <div class="container">
-    <p class="eyebrow reveal">What I will do for you</p>
-    <h2 class="sec-title reveal">What I <span class="cyan">Do</span></h2>
-    <div class="svc-grid">
-      <div class="svc-card reveal"><div class="svc-icon">🖥️</div><h3>Frontend Development</h3><p>Responsive, accessible interfaces with HTML, CSS, JavaScript, React and Tailwind CSS.</p></div>
-      <div class="svc-card reveal"><div class="svc-icon">⚙️</div><h3>Backend Development</h3><p>Reliable server-side systems with Java, Spring Boot, Hibernate/JPA and PostgreSQL.</p></div>
-      <div class="svc-card reveal"><div class="svc-icon">🔌</div><h3>REST API Design</h3><p>Clean, documented APIs with Spring, secured by Spring Security and JWT.</p></div>
-      <div class="svc-card reveal"><div class="svc-icon">🤖</div><h3>AI-Assisted Building</h3><p>Shipping faster with AI in the loop — and exploring Spring AI &amp; RAG pipelines.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= 7. TECHNICAL SKILLS ================= -->
-<section id="skills">
-  <div class="container">
-    <p class="eyebrow reveal">My toolbox</p>
-    <h2 class="sec-title reveal">Technical <span class="cyan">Skills</span></h2>
-    <div class="tile-grid">
-      <div class="tile reveal"><span class="t-badge">Ja</span><p>Java</p></div>
-      <div class="tile reveal"><span class="t-badge">Sb</span><p>Spring Boot</p></div>
-      <div class="tile reveal"><span class="t-badge">Re</span><p>React</p></div>
-      <div class="tile reveal"><span class="t-badge">Tw</span><p>Tailwind CSS</p></div>
-      <div class="tile reveal"><span class="t-badge">Js</span><p>JavaScript</p></div>
-      <div class="tile reveal"><span class="t-badge">H5</span><p>HTML5</p></div>
-      <div class="tile reveal"><span class="t-badge">C3</span><p>CSS3</p></div>
-      <div class="tile reveal"><span class="t-badge">Pg</span><p>PostgreSQL</p></div>
-      <div class="tile reveal"><span class="t-badge">Dk</span><p>Docker</p></div>
-      <div class="tile reveal"><span class="t-badge">Mv</span><p>Maven</p></div>
-      <div class="tile reveal"><span class="t-badge">Gt</span><p>Git &amp; GitHub</p></div>
-      <div class="tile reveal"><span class="t-badge">Jw</span><p>JWT Auth</p></div>
-      <div class="tile reveal"><span class="t-badge">AI</span><p>Spring AI</p></div>
-      <div class="tile reveal"><span class="t-badge">Rg</span><p>RAG</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= 8. AVAILABILITY BANNER ================= -->
-<section id="cta">
-  <div class="container">
-    <div class="cta-banner reveal">
-      <h2>I'm <span class="cyan">Available</span> for internships</h2>
-      <p>Looking for a software engineering intern who ships, learns fast, and builds with AI in the loop? Let's talk.</p>
-      <a href="#contact" class="btn btn-fill">Hire Me</a>
-    </div>
-  </div>
-</section>
-
-<!-- ================= 9. SKILLS MARQUEE ================= -->
-<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee-track">
-  <span>Java</span><span>Spring Boot</span><span>React</span><span>Tailwind CSS</span><span>JavaScript</span><span>PostgreSQL</span><span>Docker</span><span>REST APIs</span><span>Git</span><span>Spring AI</span><span>RAG</span><span>Maven</span>
-</div></div>
-
-<!-- ================= 10. CONTACT ================= -->
-<section id="contact">
-  <div class="container">
-    <p class="eyebrow reveal">Get in touch</p>
-    <h2 class="sec-title reveal">Contact <span class="cyan">Me</span></h2>
-    <div class="contact-grid">
-      <div class="contact-info reveal">
-        <a class="c-row" href="https://www.linkedin.com/in/ramesh-sujanthan" target="_blank" rel="noopener">
-          <span class="c-icon">💼</span><span><strong>LinkedIn</strong><em>linkedin.com/in/ramesh-sujanthan</em></span><span class="c-arrow">→</span>
-        </a>
-        <a class="c-row" href="https://github.com/sujanthan242" target="_blank" rel="noopener">
-          <span class="c-icon">💻</span><span><strong>GitHub</strong><em>github.com — code &amp; projects</em></span><span class="c-arrow">→</span>
-        </a>
-        <a class="c-row" href="https://wa.me/94742266595" target="_blank" rel="noopener">
-          <span class="c-icon">💬</span><span><strong>WhatsApp</strong><em>+94 74 226 6595 — chat with me</em></span><span class="c-arrow">→</span>
-        </a>
-        <a class="c-row" href="mailto:sujanleo242@gmail.com">
-          <span class="c-icon">✉️</span><span><strong>Email</strong><em>sujanleo242@gmail.com</em></span><span class="c-arrow">→</span>
-        </a>
-      </div>
-      <form class="contact-form reveal" id="contact-form">
-        <input type="text" id="cf-name" placeholder="Full Name" required />
-        <input type="email" id="cf-email" placeholder="Email Address" required />
-        <input type="text" id="cf-subject" placeholder="Subject" />
-        <textarea id="cf-msg" placeholder="Your Message" rows="5" required></textarea>
-        <button type="submit" class="btn btn-fill">Send Message</button>
-      </form>
-    </div>
-  </div>
-</section>
-
-<!-- ================= 11. FOOTER ================= -->
-<footer>
-  <div class="container footer-inner">
-    <p>Copyright © 2026 by Ramesh sujanthan</p>
-    <a href="#home" class="to-top" aria-label="Back to top">↑</a>
-  </div>
-</footer>
-
-<!-- cursor-tracking eye -->
-<div class="eye-wrap" id="eye-wrap" title="It follows your cursor. Yes, really.">
-  <div class="eye"><div class="pupil" id="pupil"></div></div>
+<section id="work" class="wrap reveal">
+<div class="kicker">Work</div><h2>Selected builds</h2>
+<div class="grid">
+<div class="card"><h3>Faculty AI</h3><p>AI study app for my faculty — students upload lecture notes and past papers and get lecturer-style answers with sources, plus prediction features. A Matroxx product.</p><span class="tag">In development · Pilot</span></div>
+<div class="card"><h3>AI Agents with n8n</h3><p>A clinic WhatsApp support agent and a document Q&amp;A agent that answers from uploaded files, demonstrated in n8n.</p><span class="tag">Demonstrations</span></div>
+<div class="card"><h3>Matroxx</h3><p>The service startup I founded — websites, AI agents and automation for businesses.</p><p style="margin-top:12px"><a href="https://matroxx-preview.onrender.com" target="_blank" rel="noopener">Visit Matroxx →</a></p><span class="tag">Founder</span></div>
+<div class="card"><h3>CampusCoins LK</h3><p>Expense tracker built for Sri Lankan university students — hostel, boarding or home, with Mahapola and bursary income.</p><span class="tag">Prototype</span></div>
 </div>
+</section>
 
-<script src="js/main.js?v=20261219"></script>
+<section id="education" class="wrap reveal">
+<div class="kicker">Education Journey</div><h2>The timeline</h2>
+<div class="timeline">
+<div class="t-item"><span class="t-date">2020</span><h3>G.C.E. Ordinary Level</h3><p>Tientsin Tamil Maha Vidyalaya, Bogawanthalawa — 6A, 2B, 1C. Mathematics A, Science B.</p></div>
+<div class="t-item"><span class="t-date">2020 ⟶ 2023</span><h3>G.C.E. Advanced Level</h3><p>Norwood Tamil Maha Vidyalayam — Engineering Technology stream, 2B, 1C.</p></div>
+<div class="t-item"><span class="t-date">2024 ⟶ 2025</span><h3>English Diploma</h3><p>One-year English diploma at Tea Leaf Trust, Bogawanthalawa.</p></div>
+<div class="t-item"><span class="t-date">2025</span><h3>Full-Stack Development</h3><p>Full-stack development course completed on Udemy.</p></div>
+<div class="t-item"><span class="t-date">2025 ⟶ 2029</span><h3>BICT (Hons) — Software</h3><p>Faculty of Technology, South Eastern University of Sri Lanka. 2023/2024 batch, currently studying.</p></div>
+<div class="t-item"><span class="t-date">IN PROGRESS</span><h3>Java + Spring Boot Specialization</h3><p>Udemy specialization with Telusko / Navin Reddy — learning now, not yet completed.</p></div>
+</div>
+</section>
+
+<section id="services" class="wrap reveal">
+<div class="kicker">Services</div><h2>What I build</h2>
+<div class="grid">
+<div class="card"><h3>Backend Development</h3><p>Java and Spring Boot services with clean architecture, security and data modelling.</p></div>
+<div class="card"><h3>REST API Design</h3><p>Well-structured APIs with JWT authentication, validation and documentation.</p></div>
+<div class="card"><h3>Frontend Development</h3><p>Responsive React and Next.js interfaces that fit every screen.</p></div>
+<div class="card"><h3>AI-Assisted Building</h3><p>AI agents, RAG and automation with Spring AI and n8n — reviewed, tested, explainable.</p></div>
+</div>
+</section>
+
+<section id="skills" class="wrap reveal">
+<div class="kicker">Skills</div><h2>Arsenal</h2>
+<div class="skills">
+<span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>Spring AI</span><span>REST APIs</span><span>PostgreSQL</span><span>Hibernate / JPA</span><span>Maven</span><span>Docker</span><span>React</span><span>Next.js</span><span>TypeScript</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Tailwind CSS</span><span>Git &amp; GitHub</span><span>JWT</span><span>RAG</span><span>n8n</span>
+</div>
+</section>
+
+<section id="contact" class="wrap contact reveal">
+<div class="kicker">Contact</div><h2>Let's build something<br>that runs forever.</h2>
+<p class="lead" style="margin:0 auto">Internships, projects, or Matroxx work — my inbox is open.</p>
+<form id="cform" style="max-width:560px;margin:28px auto 0;display:grid;gap:12px;text-align:left">
+<input id="cf-name" placeholder="Full Name" required style="padding:14px 18px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--text)">
+<input id="cf-email" type="email" placeholder="Email Address" required style="padding:14px 18px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--text)">
+<textarea id="cf-msg" placeholder="Your Message" rows="4" required style="padding:14px 18px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--text)"></textarea>
+<button class="btn btn-fill" type="submit" style="border:0;cursor:pointer">Send Message</button></form>
+<div class="btns">
+<a class="btn btn-fill" href="mailto:sujanleo242@gmail.com">sujanleo242@gmail.com</a>
+<a class="btn btn-ghost" href="https://www.linkedin.com/in/ramesh-sujanthan" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn btn-ghost" href="https://github.com/Sujanthan242" target="_blank" rel="noopener">GitHub</a>
+<a class="btn btn-ghost" href="https://wa.me/94742266595" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</section>
+
+<footer>Copyright © 2026 by Ramesh Sujanthan · Designed &amp; built with Thor ⚡</footer>
+
+<script>
+const roles=["Aspiring Software Engineer","Java • Spring Boot • REST APIs","Building AI Agents with n8n","Founder of Matroxx"];
+const el=document.getElementById('typed');let r=0,c=0,del=false;
+(function tick(){const w=roles[r];el.textContent=w.slice(0,c)+(del?'':'▌');
+ if(!del&&c<w.length){c++;setTimeout(tick,55)}
+ else if(!del){del=true;setTimeout(tick,1600)}
+ else if(c>0){c--;setTimeout(tick,28)}
+ else{del=false;r=(r+1)%roles.length;setTimeout(tick,350)}})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(s=>io.observe(s));
+
+setTimeout(()=>document.getElementById('boot').classList.add('done'),900);
+document.getElementById('cform').addEventListener('submit',e=>{e.preventDefault();
+ const n=document.getElementById('cf-name').value,m=document.getElementById('cf-msg').value;
+ location.href='mailto:sujanleo242@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(m);});
+</script>
 </body>
 </html>
