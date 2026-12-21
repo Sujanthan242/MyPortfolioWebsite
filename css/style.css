@@ -436,3 +436,34 @@ section:has(.sec-title.reveal.in) .sec-title::after, .sec-title.reveal.in::after
 .fpill { transition: .25s; }
 .fpill:hover, .fpill.active { box-shadow: 0 0 18px rgba(0,229,255,.4); }
 @media (prefers-reduced-motion: reduce) { .work-card::before,.work-emoji{animation:none} }
+
+/* ============ LATEST WORK ULTRA FUTURISTIC 2026-12-21 ============ */
+#work { position:relative; overflow:hidden;
+  background:
+   radial-gradient(520px 300px at 8% 6%, rgba(0,229,255,.16), transparent 62%),
+   radial-gradient(520px 300px at 92% 94%, rgba(255,59,48,.12), transparent 62%),
+   linear-gradient(rgba(0,229,255,.045) 1px, transparent 1px),
+   linear-gradient(90deg, rgba(0,229,255,.045) 1px, transparent 1px);
+  background-size:auto,auto,42px 42px,42px 42px; }
+.work-grid { perspective: 1200px; }
+.work-card { transform-style: preserve-3d; border-radius: 6px 26px 6px 26px;
+  background: linear-gradient(155deg, rgba(0,229,255,.14), rgba(8,13,29,.96) 42%, rgba(255,196,86,.07));
+  box-shadow: inset 0 0 0 1px rgba(0,229,255,.12), 0 18px 44px rgba(0,0,0,.45); }
+.work-card:hover { transform: translateY(-12px) rotateX(4deg) rotateY(-4deg) scale(1.02);
+  box-shadow: inset 0 0 0 1px rgba(0,229,255,.3), 0 30px 64px rgba(0,0,0,.55), 0 0 44px rgba(0,229,255,.42); }
+.work-card .shine { display:none; }
+.work-card h3 { background: linear-gradient(92deg,#fff,var(--cyan) 60%,#ffc456);
+  -webkit-background-clip:text; background-clip:text; color:transparent; }
+.work-top { position:relative; z-index:1; }
+.work-card h3,.work-card p,.work-card .tags { position:relative; z-index:1; }
+.work-emoji { width:70px; height:70px; font-size:2.3rem;
+  box-shadow: 0 0 26px rgba(0,229,255,.45), inset 0 0 18px rgba(0,229,255,.22); }
+.pill::before { content:''; display:inline-block; width:7px; height:7px; border-radius:50%;
+  background:#37e08b; box-shadow:0 0 10px #37e08b; margin-right:7px; vertical-align:1px;
+  animation:pillpulse 1.6s infinite; }
+@keyframes pillpulse { 50%{opacity:.3} }
+.fpill { background: rgba(0,229,255,.06); border:1px solid rgba(0,229,255,.4); color:var(--text);
+  padding:9px 22px; border-radius:999px; cursor:pointer; font-weight:600; }
+.fpill.active { background: linear-gradient(92deg, rgba(0,229,255,.28), rgba(255,196,86,.22)); color:#fff; }
+@media (max-width:620px){ .work-card:hover{transform:translateY(-6px)} .work-emoji{width:58px;height:58px} }
+@media (prefers-reduced-motion: reduce){ .pill::before{animation:none} }
