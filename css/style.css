@@ -467,3 +467,49 @@ section:has(.sec-title.reveal.in) .sec-title::after, .sec-title.reveal.in::after
 .fpill.active { background: linear-gradient(92deg, rgba(0,229,255,.28), rgba(255,196,86,.22)); color:#fff; }
 @media (max-width:620px){ .work-card:hover{transform:translateY(-6px)} .work-emoji{width:58px;height:58px} }
 @media (prefers-reduced-motion: reduce){ .pill::before{animation:none} }
+
+/* ============ ALL SECTIONS FUTURISTIC PRO 2026-12-21 ============ */
+section { position:relative; overflow:hidden;
+  background:
+   radial-gradient(560px 320px at 6% 4%, rgba(0,229,255,.09), transparent 62%),
+   radial-gradient(560px 320px at 94% 96%, rgba(255,196,86,.06), transparent 62%),
+   linear-gradient(rgba(0,229,255,.032) 1px, transparent 1px),
+   linear-gradient(90deg, rgba(0,229,255,.032) 1px, transparent 1px);
+  background-size:auto,auto,44px 44px,44px 44px; }
+.sec-title { background:linear-gradient(92deg,#fff,var(--cyan) 58%,#ffc456);
+  -webkit-background-clip:text; background-clip:text; color:transparent; }
+.sec-title .cyan { color:transparent; }
+.eyebrow { color:var(--cyan); }
+.edu-card,.svc-card,.tile,.c-row,.contact-form,.cta-banner,.about-photo {
+  position:relative; overflow:hidden; border-radius:6px 26px 6px 26px;
+  background:linear-gradient(155deg, rgba(0,229,255,.11), rgba(8,13,29,.96) 45%, rgba(255,196,86,.06));
+  border:1px solid rgba(0,229,255,.32);
+  box-shadow:inset 0 0 0 1px rgba(0,229,255,.10), 0 16px 40px rgba(0,0,0,.42);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s, border-color .35s; }
+.edu-card::before,.svc-card::before,.tile::before,.cta-banner::before {
+  content:''; position:absolute; top:0; left:0; right:0; height:2px;
+  background:linear-gradient(90deg,transparent,var(--cyan),#ffc456,transparent);
+  background-size:200% 100%; animation:energy 3.4s linear infinite; }
+.svc-grid,.tile-grid,.edu-list { perspective:1200px; }
+.svc-card:hover,.tile:hover { transform:translateY(-10px) rotateX(4deg) rotateY(-4deg) scale(1.02);
+  border-color:rgba(0,229,255,.7); box-shadow:0 26px 56px rgba(0,0,0,.52),0 0 36px rgba(0,229,255,.36); }
+.edu-card:hover { transform:translateX(8px) scale(1.012); border-color:rgba(0,229,255,.7);
+  box-shadow:0 22px 48px rgba(0,0,0,.5),0 0 34px rgba(0,229,255,.34); }
+.svc-icon,.t-badge { display:inline-flex; align-items:center; justify-content:center;
+  border:2px dashed rgba(0,229,255,.5); background:rgba(0,229,255,.06);
+  box-shadow:0 0 22px rgba(0,229,255,.32), inset 0 0 16px rgba(0,229,255,.18); }
+.svc-icon { width:66px; height:66px; border-radius:50%; font-size:1.7rem; }
+.t-badge { border-radius:50%; }
+.about-photo { padding:10px; }
+.about-photo img { border-radius:4px 20px 4px 20px; }
+.c-row:hover { transform:translateX(6px); border-color:rgba(0,229,255,.65);
+  box-shadow:0 16px 38px rgba(0,0,0,.46),0 0 28px rgba(0,229,255,.3); }
+.contact-form input,.contact-form textarea { background:rgba(0,229,255,.05);
+  border:1px solid rgba(0,229,255,.3); color:var(--text); border-radius:12px; }
+.contact-form input:focus,.contact-form textarea:focus { outline:none; border-color:var(--cyan);
+  box-shadow:0 0 18px rgba(0,229,255,.35); }
+.btn-fill { background:linear-gradient(92deg,var(--cyan),#35f0c8); }
+.soc { border:1px solid rgba(0,229,255,.4); background:rgba(0,229,255,.06); transition:.3s; }
+.soc:hover { transform:translateY(-4px); box-shadow:0 0 22px rgba(0,229,255,.45); }
+@media (max-width:620px){ .svc-card:hover,.tile:hover{transform:translateY(-6px)} .edu-card:hover{transform:none} }
+@media (prefers-reduced-motion:reduce){ .edu-card::before,.svc-card::before,.tile::before,.cta-banner::before{animation:none} }
