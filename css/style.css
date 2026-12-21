@@ -354,3 +354,33 @@ footer { border-top: 1px solid rgba(0,229,255,.12); padding: 28px 0; background:
   .tile-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
   .cta-banner { padding: 44px 22px; }
 }
+
+/* ============ RESPONSIVE ALL DEVICES 2026-12-21 ============ */
+html, body { max-width: 100%; overflow-x: hidden; }
+.edu-list { width: 100%; }
+.edu-card { border-radius: 28px; padding: clamp(20px, 4vw, 28px) clamp(20px, 5vw, 40px); overflow-wrap: break-word; }
+.edu-card h3 { overflow-wrap: break-word; }
+.work-grid, .svc-grid, .tile-grid, .about-grid, .hero-grid { min-width: 0; }
+.work-grid > *, .svc-grid > *, .tile-grid > *, .about-grid > *, .hero-grid > * { min-width: 0; }
+@media (max-width: 1020px) {
+  .container { width: min(1140px, 94%); }
+}
+@media (max-width: 620px) {
+  .container { width: 92%; }
+  .edu-list { gap: 16px; }
+  .edu-card { border-radius: 22px; padding: 20px; }
+  .edu-card h3 { font-size: 1.12rem; }
+  .sec-title { font-size: clamp(1.9rem, 9vw, 2.4rem); }
+  .eyebrow { letter-spacing: 2.5px; }
+  .tile-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-inner { flex-direction: column; text-align: center; }
+}
+@media (max-width: 380px) {
+  .container { width: 94%; }
+  section { padding: 52px 0; }
+  .edu-card { padding: 18px 16px; border-radius: 18px; }
+  .hero-text h1 { font-size: clamp(1.8rem, 10vw, 2.2rem); }
+  .hero-cta .btn { flex: 1 1 100%; text-align: center; }
+  .tile-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .logo { font-size: 1.3rem; }
+}
