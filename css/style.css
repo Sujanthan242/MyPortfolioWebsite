@@ -384,3 +384,27 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .tile-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .logo { font-size: 1.3rem; }
 }
+
+/* ============ PRO ANIMATIONS 2026-12-21 ============ */
+.sec-title { position: relative; }
+.sec-title::after { content:''; display:block; width:0; height:3px; margin:16px auto 0; border-radius:3px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent); transition: width 1s cubic-bezier(.2,.8,.2,1) .2s; }
+section:has(.sec-title.reveal.in) .sec-title::after, .sec-title.reveal.in::after { width: min(220px, 60%); }
+.reveal { transition: opacity .8s cubic-bezier(.2,.8,.2,1), transform .8s cubic-bezier(.2,.8,.2,1); }
+.edu-card.reveal:nth-child(1){transition-delay:.05s}.edu-card.reveal:nth-child(2){transition-delay:.15s}
+.edu-card.reveal:nth-child(3){transition-delay:.25s}.edu-card.reveal:nth-child(4){transition-delay:.35s}
+.edu-card.reveal:nth-child(5){transition-delay:.45s}.edu-card.reveal:nth-child(6){transition-delay:.55s}
+.work-grid .reveal:nth-child(2),.svc-grid .reveal:nth-child(2){transition-delay:.12s}
+.work-grid .reveal:nth-child(3),.svc-grid .reveal:nth-child(3){transition-delay:.24s}
+.work-grid .reveal:nth-child(4),.svc-grid .reveal:nth-child(4){transition-delay:.36s}
+.edu-card, .svc-card, .tile { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s, border-color .35s; }
+.edu-card:hover { transform: translateX(8px) scale(1.01); border-color: rgba(0,229,255,.6); }
+.svc-card:hover, .tile:hover { transform: translateY(-8px) scale(1.02); }
+.t-date { display:inline-block; padding:4px 14px; border:1px solid rgba(0,229,255,.45); border-radius:999px;
+  color: var(--cyan); font-weight:700; letter-spacing:1px; background: rgba(0,229,255,.07); }
+.edu-card:hover .t-date { background: rgba(0,229,255,.16); box-shadow: var(--glow-soft); }
+.halo, .hero-photo img { animation: floaty 6s ease-in-out infinite; }
+@keyframes floaty { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+.btn { transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s; }
+.btn:active { transform: scale(.97); }
+@media (prefers-reduced-motion: reduce) { .halo,.hero-photo img{animation:none} }
