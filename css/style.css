@@ -408,3 +408,31 @@ section:has(.sec-title.reveal.in) .sec-title::after, .sec-title.reveal.in::after
 .btn { transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s; }
 .btn:active { transform: scale(.97); }
 @media (prefers-reduced-motion: reduce) { .halo,.hero-photo img{animation:none} }
+
+/* ============ LATEST WORK FUTURISTIC 2026-12-21 ============ */
+#work { background:
+  radial-gradient(640px 340px at 12% 0%, rgba(0,229,255,.10), transparent 60%),
+  radial-gradient(640px 340px at 88% 100%, rgba(255,196,86,.08), transparent 60%); }
+.work-card { position: relative; overflow: hidden; border-radius: 22px;
+  background: linear-gradient(160deg, rgba(0,229,255,.08), rgba(10,16,35,.92) 45%);
+  border: 1px solid rgba(0,229,255,.35); }
+.work-card::before { content:''; position:absolute; top:0; left:0; right:0; height:2px;
+  background: linear-gradient(90deg, transparent, var(--cyan), #ffc456, transparent);
+  background-size: 200% 100%; animation: energy 3.2s linear infinite; }
+@keyframes energy { to { background-position: 200% 0; } }
+.work-card::after { content:''; position:absolute; inset:0; pointer-events:none;
+  background: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 100% 26px; opacity:.5; }
+.work-card:hover { transform: translateY(-10px) scale(1.015); border-color: rgba(0,229,255,.75);
+  box-shadow: 0 24px 54px rgba(0,0,0,.5), 0 0 34px rgba(0,229,255,.35); }
+.work-emoji { display:inline-flex; align-items:center; justify-content:center; width:62px; height:62px;
+  border-radius:50%; border:2px dashed rgba(0,229,255,.55); background: rgba(0,229,255,.06);
+  animation: ringspin 14s linear infinite; }
+@keyframes ringspin { to { transform: rotate(360deg); } }
+.work-card .pill { background: rgba(0,229,255,.10); box-shadow: 0 0 16px rgba(0,229,255,.25); }
+.work-card h3 { letter-spacing:.4px; }
+.tags span { transition: .25s; }
+.work-card:hover .tags span { border-color: rgba(255,196,86,.7); color:#ffc456; }
+.fpill { transition: .25s; }
+.fpill:hover, .fpill.active { box-shadow: 0 0 18px rgba(0,229,255,.4); }
+@media (prefers-reduced-motion: reduce) { .work-card::before,.work-emoji{animation:none} }
